@@ -1,0 +1,42 @@
+PROYECTO MACHINE LEARNING - WEB HTML + CSS + JAVASCRIPT + PYTHON
+
+1. Copia tus CSV a:
+   backend/datasets/dataset1_regresion.csv
+   backend/datasets/dataset2_clasificacion.csv
+   backend/datasets/dataset3_clustering.csv
+
+2. Abre la carpeta MachineLearning_Web en Visual Studio Code.
+
+3. En PowerShell, desde la carpeta principal:
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install -r requirements.txt
+
+4. Ejecuta el servidor:
+   python -m uvicorn backend.main:app --reload
+
+5. Abre en el navegador:
+   http://127.0.0.1:8000
+
+6. Para ngrok, con el servidor activo abre otra terminal:
+   ngrok http 8000
+
+COLUMNAS ESPERADAS
+
+Regresión:
+horas_estudio, nota_examen, anios_experiencia, salario_mensual,
+inversion_publicidad, ventas_mensuales, temperatura_c, consumo_helados
+
+Clasificación:
+edad, ingreso_mensual, ratio_deuda, anios_antiguedad_laboral,
+score_crediticio, credito_aprobado
+
+Clustering:
+id_cliente, ingreso_anual_miles, puntaje_gasto, visitas_mes
+
+NOTAS
+- El proyecto divide regresión y clasificación en 70% entrenamiento y 30% prueba.
+- Para clasificación se usa división estratificada para conservar la proporción de clases.
+- En clustering se ajustan escalador y K-Means únicamente con entrenamiento; luego se asignan los datos de prueba.
+- Los resultados se calculan con los CSV reales al abrir cada módulo.
+- No incluye datasets de ejemplo: coloca los tuyos en las rutas indicadas.

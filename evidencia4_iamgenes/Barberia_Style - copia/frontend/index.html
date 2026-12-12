@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería Style</title>
+    <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <h1 class="titulo-principal">Barbería Style</h1>
+        <p class="subtitulo-principal">Tu estilo, nuestra pasión</p>
+    </header>
+
+    <main class="contenedor-principal">
+
+        <!-- PRESENTACIÓN Y SERVICIOS -->
+        <section class="seccion seccion-bienvenida">
+            <h2 class="titulo-seccion">Bienvenido a Barbería Style</h2>
+            <p class="texto-bienvenida">
+                Encuentra el estilo que mejor va contigo.
+            </p>
+
+            <h3 class="subtitulo-seccion">Nuestros servicios</h3>
+
+            <ul class="lista-servicios">
+                <li class="elemento-servicio">Corte clásico - S/ 25</li>
+                <li class="elemento-servicio">Corte Fade - S/ 35</li>
+                <li class="elemento-servicio">Perfilado de barba - S/ 20</li>
+            </ul>
+        </section>
+
+        <!-- FORMULARIO DE CITAS -->
+        <section id="seccion-citas" class="seccion seccion-citas">
+            <h2 class="titulo-seccion">Solicita tu cita</h2>
+
+            <p class="texto-citas">
+                Completa tus datos y enviaremos tu solicitud a Barbería Style.
+            </p>
+
+            <form id="formulario-cita" class="formulario formulario-citas">
+
+                <div class="campo-formulario">
+                    <label for="nombre-cliente" class="etiqueta-formulario">
+                        Nombre completo
+                    </label>
+                    <input
+                        type="text"
+                        id="nombre-cliente"
+                        class="entrada-formulario"
+                        placeholder="Escribe tu nombre"
+                        required
+                    >
+                </div>
+
+                <div class="campo-formulario">
+    <label class="etiqueta-formulario">
+        Elige tu corte de cabello
+    </label>
+
+    <p class="texto-citas">
+        Selecciona la fotografía del estilo que te gustaría llevar.
+    </p>
+
+    <div class="catalogo-cortes">
+
+        <button type="button" class="tarjeta-corte"
+            data-servicio="Corte clásico"
+            data-estilo="Corte clásico">
+            <img src="/img/cortes/corte-clasico.jpg" alt="Corte clásico">
+            <span class="nombre-corte">Corte clásico</span>
+            <span class="precio-corte">S/ 25</span>
+        </button>
+
+        <button type="button" class="tarjeta-corte"
+            data-servicio="Corte Fade"
+            data-estilo="Low Fade">
+            <img src="/img/cortes/low-fade.jpg" alt="Low Fade">
+            <span class="nombre-corte">Low Fade</span>
+            <span class="precio-corte">Servicio Fade · S/ 35</span>
+        </button>
+
+        <button type="button" class="tarjeta-corte"
+            data-servicio="Corte Fade"
+            data-estilo="Mid Fade">
+            <img src="/img/cortes/mid-fade.jpg" alt="Mid Fade">
+            <span class="nombre-corte">Mid Fade</span>
+            <span class="precio-corte">Servicio Fade · S/ 35</span>
+        </button>
+
+        <button type="button" class="tarjeta-corte"
+            data-servicio="Corte Fade"
+            data-estilo="High Fade">
+            <img src="/img/cortes/high-fade.jpg" alt="High Fade">
+            <span class="nombre-corte">High Fade</span>
+            <span class="precio-corte">Servicio Fade · S/ 35</span>
+        </button>
+
+        <button type="button" class="tarjeta-corte"
+            data-servicio="Corte Fade"
+            data-estilo="Taper Fade">
+            <img src="/img/cortes/taper-fade.jpg" alt="Taper Fade">
+            <span class="nombre-corte">Taper Fade</span>
+            <span class="precio-corte">Servicio Fade · S/ 35</span>
+        </button>
+
+        <button type="button" class="tarjeta-corte"
+            data-servicio="Perfilado de barba"
+            data-estilo="Perfilado de barba">
+            <img src="/img/cortes/perfilado-barba.jpg" alt="Perfilado de barba">
+            <span class="nombre-corte">Perfilado de barba</span>
+            <span class="precio-corte">S/ 20</span>
+        </button>
+
+    </div>
+
+    <!-- Se conserva el identificador para el JavaScript actual -->
+    <input type="hidden" id="servicio-cita" required>
+
+    <!-- Guardará el estilo específico seleccionado -->
+    <input type="hidden" id="estilo-cita">
+    <p id="seleccion-corte" class="seleccion-corte">
+        Todavía no has seleccionado un estilo.
+    </p>
+</div>
+
+                <div class="campo-formulario">
+                    <label for="fecha-cita" class="etiqueta-formulario">
+                        Fecha
+                    </label>
+                    <input
+                        type="date"
+                        id="fecha-cita"
+                        class="entrada-formulario"
+                        required
+                    >
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="hora-cita" class="etiqueta-formulario">
+                        Hora
+                    </label>
+                    <input
+                        type="time"
+                        id="hora-cita"
+                        class="entrada-formulario"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="boton boton-cita">
+                    Solicitar cita
+                </button>
+
+                <p id="mensaje-cita" class="mensaje-cita"></p>
+
+            </form>
+        </section>
+
+
+        <!-- ANALIZADOR DE CABELLO CON IA -->
+        <section class="seccion seccion-analizador">
+            <h2 class="titulo-seccion">Analizador de cabello con IA</h2>
+            <p class="texto-bienvenida">
+                Sube una fotografía clara del cabello para obtener una clasificación orientativa.
+            </p>
+
+            <form id="formulario-analizador" class="formulario formulario-analizador">
+                <div class="campo-formulario">
+                    <label for="imagen-cabello" class="etiqueta-formulario">Fotografía (JPG, PNG o WEBP)</label>
+                    <input
+                        type="file"
+                        id="imagen-cabello"
+                        class="entrada-formulario"
+                        accept="image/jpeg,image/png,image/webp"
+                        required
+                    >
+                </div>
+                <img id="vista-previa-cabello" class="vista-previa-cabello" alt="Vista previa de la fotografía" hidden>
+                <button type="submit" class="boton">Analizar cabello</button>
+                <p id="resultado-cabello" class="resultado-cabello" aria-live="polite"></p>
+            </form>
+            <p class="nota-analizador">
+                Categorías: trenzas, rizado, rastas, afro/muy rizado, cabello corto masculino, lacio y ondulado.
+                El resultado es una estimación y no reemplaza la evaluación de un barbero.
+            </p>
+        </section>
+
+        <!-- ASISTENTE VIRTUAL -->
+        <section class="seccion seccion-chat">
+            <h2 class="titulo-seccion">Asistente virtual</h2>
+
+            <div id="conversacion" class="conversacion">
+                <p class="mensaje-bienvenida">
+                    ¡Hola! Soy el asistente virtual de Barbería Style.
+                    ¿En qué puedo ayudarte?
+                </p>
+            </div>
+
+            <form id="formulario-chat" class="formulario formulario-chat">
+                <input
+                    type="text"
+                    id="mensaje"
+                    class="entrada-chat"
+                    placeholder="Escribe tu mensaje..."
+                    required
+                >
+
+                <button type="submit" class="boton boton-chat">
+                    Enviar
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

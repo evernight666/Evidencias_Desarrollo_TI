@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+langchain
+langchain-groq
+python-dotenv
+pydantic
+tensorflow
+pillow
+numpy
+python-multipart
+requests

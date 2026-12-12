@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería Style</title>
+    <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <h1 class="titulo-principal">Barbería Style</h1>
+        <p class="subtitulo-principal">Tu estilo, nuestra pasión</p>
+    </header>
+
+    <main class="contenedor-principal">
+
+        <!-- PRESENTACIÓN Y SERVICIOS -->
+        <section class="seccion seccion-bienvenida">
+            <h2 class="titulo-seccion">Bienvenido a Barbería Style</h2>
+            <p class="texto-bienvenida">
+                Encuentra el estilo que mejor va contigo.
+            </p>
+
+            <h3 class="subtitulo-seccion">Nuestros servicios</h3>
+
+            <ul class="lista-servicios">
+                <li class="elemento-servicio">Corte clásico - S/ 25</li>
+                <li class="elemento-servicio">Corte Fade - S/ 35</li>
+                <li class="elemento-servicio">Perfilado de barba - S/ 20</li>
+            </ul>
+        </section>
+
+        <!-- FORMULARIO DE CITAS -->
+        <section id="seccion-citas" class="seccion seccion-citas">
+            <h2 class="titulo-seccion">Solicita tu cita</h2>
+
+            <p class="texto-citas">
+                Completa tus datos y enviaremos tu solicitud a Barbería Style.
+            </p>
+
+            <form id="formulario-cita" class="formulario formulario-citas">
+
+                <div class="campo-formulario">
+                    <label for="nombre-cliente" class="etiqueta-formulario">
+                        Nombre completo
+                    </label>
+                    <input
+                        type="text"
+                        id="nombre-cliente"
+                        class="entrada-formulario"
+                        placeholder="Escribe tu nombre"
+                        required
+                    >
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="servicio-cita" class="etiqueta-formulario">
+                        Servicio
+                    </label>
+                    <select
+                        id="servicio-cita"
+                        class="entrada-formulario"
+                        required
+                    >
+                        <option value="">Selecciona un servicio</option>
+                        <option value="Corte clásico">Corte clásico - S/ 25</option>
+                        <option value="Corte Fade">Corte Fade - S/ 35</option>
+                        <option value="Perfilado de barba">Perfilado de barba - S/ 20</option>
+                    </select>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="fecha-cita" class="etiqueta-formulario">
+                        Fecha
+                    </label>
+                    <input
+                        type="date"
+                        id="fecha-cita"
+                        class="entrada-formulario"
+                        required
+                    >
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="hora-cita" class="etiqueta-formulario">
+                        Hora
+                    </label>
+                    <input
+                        type="time"
+                        id="hora-cita"
+                        class="entrada-formulario"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="boton boton-cita">
+                    Solicitar cita
+                </button>
+
+                <p id="mensaje-cita" class="mensaje-cita"></p>
+
+            </form>
+        </section>
+
+        <!-- ASISTENTE VIRTUAL -->
+        <section class="seccion seccion-chat">
+            <h2 class="titulo-seccion">Asistente virtual</h2>
+
+            <div id="conversacion" class="conversacion">
+                <p class="mensaje-bienvenida">
+                    ¡Hola! Soy el asistente virtual de Barbería Style.
+                    ¿En qué puedo ayudarte?
+                </p>
+            </div>
+
+            <form id="formulario-chat" class="formulario formulario-chat">
+                <input
+                    type="text"
+                    id="mensaje"
+                    class="entrada-chat"
+                    placeholder="Escribe tu mensaje..."
+                    required
+                >
+
+                <button type="submit" class="boton boton-chat">
+                    Enviar
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
